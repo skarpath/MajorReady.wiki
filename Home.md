@@ -11,14 +11,14 @@ Level 1:
 4. Using The Hardy-Weinberg Principle (p^2 + 2pq + q^2 = 1), how would you find p^2, the frequency of the AA genotype?  
 	Answer:  Dominant Frequency ^2  
 	AA = pow(A,2);  
-5. Using The Hardy-Weinberg Principle (p^2 + 2pq + q^2 = 1), how would you find pq, the frequency of the Aa genotype?
-	Answer: 2 * Dominant Frequency * Recessive Frequency
-	Aa = 2 * A * a;
-6. Using The Hardy-Weinberg Principle (p^2 + 2pq + q^2 = 1), how would you find q^2, the frequency of the aa genotype?
-	Answer: Recessive Frequency ^2
-	aa = pow(a,2);
-7. 
-
+5. Using The Hardy-Weinberg Principle (p^2 + 2pq + q^2 = 1), how would you find pq, the frequency of the Aa genotype?  
+	Answer: 2 * Dominant Frequency * Recessive Frequency  
+	Aa = 2 * A * a;  
+6. Using The Hardy-Weinberg Principle (p^2 + 2pq + q^2 = 1), how would you find q^2, the frequency of the aa genotype?  
+	Answer: Recessive Frequency ^2  
+	aa = pow(a,2);  
+7.   
+  
 
 Level 2:
 1. Create own gene
