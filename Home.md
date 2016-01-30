@@ -1,16 +1,16 @@
 Welcome to the MajorReady wiki!
-Level 1:
-1. Choose feature (Dominant, recessive)
-	Short/Tall, Brown Eyes/Green Eyes, Black Hair/Blond Hair, No Hitchhiker's Thumb/Hitchhiker's Thumb
-2. What is the frequency of the dominant allele in your population?
-	Number from 0 to 1
-	a = in;
-3. How would you get the frequency of the recessive allele in your population?
-	Answer: 1 - Dominant Frequency
-	A = 1 - a;
-4. Using The Hardy-Weinberg Principle (p^2 + 2pq + q^2 = 1), how would you find p^2, the frequency of the AA genotype?
-	Answer:  Dominant Frequency ^2
-	AA = pow(A,2);
+Level 1:  
+1. Choose feature (Dominant, recessive)  
+	Short/Tall, Brown Eyes/Green Eyes, Black Hair/Blond Hair, No Hitchhiker's Thumb/Hitchhiker's Thumb  
+2. What is the frequency of the dominant allele in your population?  
+	Number from 0 to 1  
+	a = in;  
+3. How would you get the frequency of the recessive allele in your population?  
+	Answer: 1 - Dominant Frequency  
+	A = 1 - a;  
+4. Using The Hardy-Weinberg Principle (p^2 + 2pq + q^2 = 1), how would you find p^2, the frequency of the AA genotype?  
+	Answer:  Dominant Frequency ^2  
+	AA = pow(A,2);  
 5. Using The Hardy-Weinberg Principle (p^2 + 2pq + q^2 = 1), how would you find pq, the frequency of the Aa genotype?
 	Answer: 2 * Dominant Frequency * Recessive Frequency
 	Aa = 2 * A * a;
